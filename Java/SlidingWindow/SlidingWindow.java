@@ -1,3 +1,4 @@
+
 class SlidingWindow
 {
     static int maxSubArray(int nums[],int k)
@@ -22,6 +23,7 @@ class SlidingWindow
     {
         int nums[]={1,2,0,4,3,6,2,1,9,-1};
         int result=maxSubArray(nums,3);
+	// Hello i'm Nurhasan
         System.out.println(result);
     }
 }
